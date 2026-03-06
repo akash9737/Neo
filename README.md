@@ -1,16 +1,42 @@
-# neo
+# 📈 Stock Broking App (Flutter)
 
-A new Flutter project.
+A **Flutter-based Stock Broking Application** that allows users to track stock prices, buy and sell stocks, and manage their portfolio.  
+The app provides a simple and interactive UI for monitoring stock market activities.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🔐 User Login & Registration
+- 📊 Real-Time Stock Market Data
+- 💰 Buy Stocks
+- 📉 Sell Stocks
+- 📁 Portfolio Management
+- 🔎 Search Stocks
+- 📜 Transaction History
+- 📊 Stock Price Charts
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| Flutter | Mobile App Development |
+| Dart | Programming Language |
+| REST API | Fetch Stock Data |
+| Firebase / Backend API | Authentication & Data Storage |
+
+---
+
+## 📱 Screenshots
+
+| Home Screen | Portfolio | Market |
+|-------------|-----------|--------|
+| Stock List | User Portfolio | Stock Graph |
+
+(Add screenshots here)
+
+---
+
+## 📂 Project Structure
